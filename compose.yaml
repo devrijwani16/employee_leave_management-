@@ -1,0 +1,19 @@
+services:
+  app:
+      build: 
+        context: .
+        dockerfile: DockerFile
+      ports:
+      - "8000:8000"
+      image: ex:latest
+
+
+# docker compose up # aa main che run krva nu ek j
+
+    #docker compose build
+    #docker run -p 8000:8000 ex
+    #docker run img_name # docker run ex
+    #docker compose up   => એ image પરથી container automatically create + run કરશે.
+
+# docker ps  
+# docker ps -a  # all containers
